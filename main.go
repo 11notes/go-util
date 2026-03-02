@@ -6,15 +6,15 @@ import (
 	"regexp"
 	"os"
 
-	_container "github.com/11notes/go-util/container"
-	_http "github.com/11notes/go-util/http"
-	_util "github.com/11notes/go-util/util"
+	"github.com/11notes/go-util/container"
+	"github.com/11notes/go-util/http"
+	"github.com/11notes/go-util/util"
 )
 
 var(
-	Container = &_container.Container{}
-	HTTP = &_http.HTTP{}
-	Util = &_util.Util{}
+	Container = &container.Container{}
+	HTTP = &http.HTTP{}
+	Util = &util.Util{}
 )
 
 // output log in json format with time current stamp and simple string message
